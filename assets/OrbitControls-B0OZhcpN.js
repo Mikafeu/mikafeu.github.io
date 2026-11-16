@@ -1,4 +1,4 @@
-import{r as je,cG as Sx,cH as wx,j as yi}from"./index-D3b5VXJq.js";/**
+import{r as je,cH as Sx,cI as wx,j as yi}from"./index-DyD7ZPD5.js";/**
  * @license
  * Copyright 2010-2024 Three.js Authors
  * SPDX-License-Identifier: MIT
